@@ -46,6 +46,7 @@ import AppearTransition from '@/components/transitions/AppearTransition.vue';
 import { onBeforeRouteUpdate, useRoute } from 'vue-router';
 import courseData from '@/api/course.json';
 import classesData from '@/api/class.json';
+import { getCourseHours } from '@/utils/courseDuration';
 
 const props = defineProps({
     curso: String
@@ -53,7 +54,6 @@ const props = defineProps({
 
 const data = ref(null);
 const activeClass = ref(null);
-const videoThumb = ref({});
 const totalDuration = ref(0);
 const totalClasses = ref(0);
 const route = useRoute();
@@ -62,31 +62,8 @@ const route = useRoute();
 const fetchData = async (curso) => {
 
     data.value = courseData.find(course => course.id === curso);
-    const courseClasses = classesData.filter(classe => classe.course === curso);
-    totalClasses.value = courseClasses.length;
-    courseClasses.forEach(classe => {
-      videoThumb.value[classe.id] = classe.video;
-    });
-    await fetchVideoDurations(courseClasses);
-};
-
-const fetchVideoDurations = async (courseClasses) => {
-  const videoIds = courseClasses.map(classe => videoThumb.value[classe.id]).join(',');
-  const apiKey = 'AIzaSyAhRExcM6zUrfozCaJEzw7JFRsY01r5ZZs';
-  const response = await fetch(`https://www.googleapis.com/youtube/v3/videos?id=${videoIds}&part=contentDetails&key=${apiKey}`);
-  const result = await response.json();
-  totalDuration.value = Math.ceil(result.items.reduce((sum, item) => {
-    const duration = parseISO8601Duration(item.contentDetails.duration);
-    return sum + duration;
-  }, 0));
-};
-
-const parseISO8601Duration = (duration) => {
-  const match = duration.match(/PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?/);
-  const hours = parseInt(match[1] || 0);
-  const minutes = parseInt(match[2] || 0);
-  const seconds = parseInt(match[3] || 0);
-  return hours + (minutes / 60) + (seconds / 3600);
+    totalClasses.value = classesData.filter(classe => classe.course === curso).length;
+    totalDuration.value = getCourseHours(classesData, curso);
 };
 
 const setActiveClass = (classId) => {

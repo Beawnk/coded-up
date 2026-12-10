@@ -4,6 +4,7 @@
     "name": "Funções e Métodos",
     "content": "Nessa aula você irá aprender como declarar funções e métodos em JavaScript.",
     "video": "mc3TKp2XzhI",
+    "duration": 1583,
     "course": "javascript"
   },
   {
@@ -11,6 +12,7 @@
     "name": "Formulários em HTML",
     "content": "Nessa aula você irá aprender como criar formulários em HTML e como estiliza-los com CSS.",
     "video": "Wa1Ji2t2gmc",
+    "duration": 776,
     "course": "html-e-css"
   },
   {
@@ -18,6 +20,7 @@
     "name": "Animações no Figma",
     "content": "Nessa aula você irá aprender como criar animações no Figma.",
     "video": "PghmSIgpDnM",
+    "duration": 1399,
     "course": "figma"
   },
   {
@@ -25,6 +28,7 @@
     "name": "Criação de Interações",
     "content": "Nessa aula você irá aprender como criar interações no Figma.",
     "video": "MKDpqjxe1Rw",
+    "duration": 1787,
     "course": "figma"
   },
   {
@@ -32,6 +36,7 @@
     "name": "Escolha de Cores",
     "content": "Nessa aula você irá aprender como escolher cores para o seu projeto no Figma.",
     "video": "NPq8sOaqsrY",
+    "duration": 585,
     "course": "figma"
   },
   {
@@ -39,6 +44,7 @@
     "name": "Feedback Visual",
     "content": "Nessa aula você irá aprender como criar feedback visual no Figma.",
     "video": "wFWbE8OmlNQ",
+    "duration": 644,
     "course": "figma"
   },
   {
@@ -46,6 +52,7 @@
     "name": "Layouts e Grids",
     "content": "Nessa aula você irá aprender como criar layouts e grids no Figma.",
     "video": "gHdcAH1nhiU",
+    "duration": 737,
     "course": "figma"
   },
   {
@@ -53,6 +60,7 @@
     "name": "Tipografia no Figma",
     "content": "Nessa aula você irá aprender como trabalhar com tipografia no Figma.",
     "video": "6NT0kAI0ayg",
+    "duration": 1028,
     "course": "figma"
   },
   {
@@ -60,6 +68,7 @@
     "name": "CSS e Propriedades",
     "content": "Nessa aula você irá aprender como estilizar as tags de HTML utilizando CSS.",
     "video": "LWU2OR19ZG4",
+    "duration": 605,
     "course": "html-e-css"
   },
   {
@@ -67,6 +76,7 @@
     "name": "CSS Flexbox",
     "content": "Nessa aula você irá aprender como utilizar o Flexbox para criar layouts responsivos.",
     "video": "KbjLtEgmZ_E",
+    "duration": 1234,
     "course": "html-e-css"
   },
   {
@@ -74,6 +84,7 @@
     "name": "CSS Grid",
     "content": "Nessa aula você irá aprender como utilizar o Grid para criar layouts complexos.",
     "video": "IpGFoNYJJU8",
+    "duration": 1501,
     "course": "html-e-css"
   },
   {
@@ -81,6 +92,7 @@
     "name": "HTML e Tags",
     "content": "Nessa aula você irá aprender como estruturar o conteúdo de uma página utilizando tags de HTML.",
     "video": "-FQP7hD-J6A",
+    "duration": null,
     "course": "html-e-css"
   },
   {
@@ -88,6 +100,7 @@
     "name": "Laços de Repetição",
     "content": "Nessa aula você irá aprender como utilizar laços de repetição em JavaScript.",
     "video": "5rZqYPKIwkY",
+    "duration": 1205,
     "course": "javascript"
   },
   {
@@ -95,6 +108,7 @@
     "name": "Objetos e Arrays",
     "content": "Nessa aula você irá aprender como trabalhar com objetos e arrays em JavaScript.",
     "video": "yS7AcF-xRUg",
+    "duration": 1235,
     "course": "javascript"
   },
   {
@@ -102,6 +116,7 @@
     "name": "Promises e Async/Await",
     "content": "Nessa aula você irá aprender como trabalhar com Promises e Async/Await em JavaScript.",
     "video": "q28lfkBd9F4",
+    "duration": 703,
     "course": "javascript"
   },
   {
@@ -109,6 +124,7 @@
     "name": "Variáveis e Constantes",
     "content": "Nessa aula você irá aprender como declarar variáveis e constantes em JavaScript.",
     "video": "FmTO2EPatZQ",
+    "duration": 355,
     "course": "javascript"
   },
   {
@@ -116,6 +132,7 @@
     "name": "Controle de Fluxo",
     "content": "Nessa aula você irá aprender como trabalhar com controle de fluxo em Python.",
     "video": "nJkVHusJp6E",
+    "duration": 1068,
     "course": "python"
   },
   {
@@ -123,6 +140,7 @@
     "name": "Funções em Python",
     "content": "Nessa aula você irá aprender como declarar funções em Python.",
     "video": "ezfr9d7wd_k",
+    "duration": 3127,
     "course": "python"
   },
   {
@@ -130,6 +148,7 @@
     "name": "Programação Orientada a Objetos",
     "content": "Nessa aula você irá aprender como trabalhar com Programação Orientada a Objetos em Python.",
     "video": "97A_Cyyh-eU",
+    "duration": 714,
     "course": "python"
   },
   {
@@ -137,6 +156,7 @@
     "name": "Trabalhando com Módulos",
     "content": "Nessa aula você irá aprender como trabalhar com módulos em Python.",
     "video": "s3r8_Aug4y8",
+    "duration": 2270,
     "course": "python"
   },
   {
@@ -144,6 +164,7 @@
     "name": "Tratamento de Erros",
     "content": "Nessa aula você irá aprender como tratar erros em Python.",
     "video": "xz2B3bfNjEk",
+    "duration": 2261,
     "course": "python"
   },
   {
@@ -151,6 +172,7 @@
     "name": "Variáveis e Tipos",
     "content": "Nessa aula você irá aprender como declarar variáveis e tipos em Python.",
     "video": "p1jB2xQuXFU",
+    "duration": 695,
     "course": "python"
   },
   {
@@ -158,6 +180,7 @@
     "name": "API de Contexto",
     "content": "Nessa aula você irá aprender como utilizar a API de contexto em React.js.",
     "video": "VMy9Sb0eDHo",
+    "duration": 1100,
     "course": "reactjs"
   },
   {
@@ -165,6 +188,7 @@
     "name": "Gerenciamento de Estado",
     "content": "Nessa aula você irá aprender como gerenciar o estado de componentes em React.js.",
     "video": "unfHrB2sGGM",
+    "duration": 225,
     "course": "reactjs"
   },
   {
@@ -172,6 +196,7 @@
     "name": "Hooks Avançados",
     "content": "Nessa aula você irá aprender como utilizar hooks avançados em React.js.",
     "video": "MA3Ngo32qiI",
+    "duration": 3188,
     "course": "reactjs"
   },
   {
@@ -179,6 +204,7 @@
     "name": "JSX e Componentes",
     "content": "Nessa aula você irá aprender como criar componentes com JSX em React.js.",
     "video": "9iKNxnFJY_Q",
+    "duration": 783,
     "course": "reactjs"
   },
   {
@@ -186,6 +212,7 @@
     "name": "React Router",
     "content": "Nessa aula você irá aprender como utilizar o React Router para navegação em React.js.",
     "video": "7b42lVMdEjE",
+    "duration": 1510,
     "course": "reactjs"
   },
   {
@@ -193,6 +220,7 @@
     "name": "Trabalhando com Props",
     "content": "Nessa aula você irá aprender como trabalhar com props em React.js.",
     "video": "ZLtBdpwg8tI",
+    "duration": 719,
     "course": "reactjs"
   },
   {
@@ -200,6 +228,7 @@
     "name": "Jornada do Usuário",
     "content": "Nessa aula você irá aprender como criar a jornada do usuário para o seu projeto de UX Design.",
     "video": "HdktfUSqVzc",
+    "duration": 1036,
     "course": "ux-design"
   },
   {
@@ -207,6 +236,7 @@
     "name": "Personas",
     "content": "Nessa aula você irá aprender como criar personas para o seu projeto de UX Design.",
     "video": "q_NrzJBS7QI",
+    "duration": 290,
     "course": "ux-design"
   },
   {
@@ -214,6 +244,7 @@
     "name": "Pesquisa",
     "content": "Nessa aula você irá aprender como realizar pesquisas de UX Design.",
     "video": "y8U0BTrp5rg",
+    "duration": 560,
     "course": "ux-design"
   },
   {
@@ -221,6 +252,7 @@
     "name": "Protótipo",
     "content": "Nessa aula você irá aprender como criar protótipos de interfaces de usuário.",
     "video": "g5nTmyu-Unw",
+    "duration": 2077,
     "course": "ux-design"
   },
   {
@@ -228,6 +260,7 @@
     "name": "Wireframes",
     "content": "Nessa aula você irá aprender como criar wireframes para o seu projeto de UX Design.",
     "video": "qkQ0nva0_Pw",
+    "duration": 960,
     "course": "ux-design"
   }
 ]
